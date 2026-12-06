@@ -1,0 +1,12 @@
+{
+  "from": "2027-03-01",
+  "until": "2027-04-01",
+  "territories": ["north", "south"],
+  "revisions": [
+    {"territory":"north", "id":"v1", "from":"2027-02-10", "until":"2027-03-12"},
+    {"territory":"north", "id":"v2", "from":"2027-03-10", "until":"2027-03-19"},
+    {"territory":"north", "id":"v3", "from":"2027-03-21", "until":null},
+    {"territory":"south", "id":"v1", "from":"2027-01-01", "until":"2027-03-15"},
+    {"territory":"south", "id":"v2", "from":"2027-03-15", "until":null}
+  ]
+}
